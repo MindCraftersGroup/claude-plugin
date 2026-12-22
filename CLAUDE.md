@@ -21,3 +21,8 @@
 - `server.json`: official MCP Registry entry.
 - `skills/{get-started,ai-front-desk,ai-receptionist,ai-website-assistant}/SKILL.md`.
 - `README.md` is the public listing text: keep its tool, scope and privacy claims accurate.
+
+## Checking a change
+
+- Reinstall it in Claude Code (Commands above) and run one skill against the live MCP server.
+- Every tool a skill or the README names exists on the server, and the three manifests carry the same version.
